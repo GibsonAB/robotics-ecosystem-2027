@@ -4,17 +4,30 @@ Split View places multiple workbench panels in the same window. Docking brings a
 
 ## Arrange workbench panels
 
-1. Open the first panel, such as **Holographic View**.
-2. Right-click a second item in the sidebar and choose **Open to the Right** or **Open Below**. You can also start from the top-bar **Split View** control.
-3. Drag the divider to resize the panes. Use the pane's close button to remove it from the layout.
-
-Try Holographic View beside [Live Inspector](live-inspector.md). Watch the model while plotting a field from a topic on the same connection.
+1. Open a panel such as **Halo**.
+2. Open **Split View**, select **Live Inspector** under **Panel**, then choose **Open Below** or **Open to the Right**. These options are also available from the sidebar context menu.
+3. Drag the divider to resize the panes. Use a pane's close button to remove it from the layout.
 
 ## Dock an external window
 
-1. Start the external app using [Tools](tools.md) or its usual launcher.
-2. Open Split View and use the pane's docking controls to select the running window.
-3. Resize the pane and confirm that the external app redraws inside it.
-4. Use the undock action to return it to its own window. Undocking does not end the application session.
+1. Start MuJoCo or another compatible external app.
+2. Open **Split View** and select **Dock Window or Link…**.
 
-The 4.0.50-1 development check exercised docking, resizing, pausing, and undocking with **Gazebo Harmonic** under X11/XWayland. Native Wayland docking and compatibility with other applications still need release verification. If a window does not dock, use it as a separate window and check the release notes for the supported display session. Split View can also open web links in a pane.
+![Split View menu with the Dock Window or Link action highlighted](images/halo-split-menu.webp)
+
+3. In **External pane**, select the running window and click **Dock selected**, or drag it to the drop area.
+
+![External pane with the OpenArm MuJoCo window selected in the X11 and XWayland window list](images/openarm-window-picker.webp)
+
+4. Resize the pane to check that the external window redraws inside it. Use **Undock** to return it to its own window.
+
+![Halo beside the running OpenArm scene in docked MuJoCo with the Undock button visible](images/openarm-docked-mujoco.webp)
+
+*OpenArm is running in docked MuJoCo. You can also add [Live Inspector](live-inspector.md#plot-an-openarm-joint) under Halo.*
+
+## Troubleshooting
+
+- If the window is missing from the picker, make sure it is open and select **Refresh**. The screenshot shows the X11/XWayland window picker. Check the release notes for supported display sessions.
+- If the docked window does not take input, select **Focus**. If it does not redraw correctly, try resizing or undocking it and using it in a separate window.
+
+Split View can also open a web link in an external pane.
