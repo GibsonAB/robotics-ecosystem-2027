@@ -20,10 +20,14 @@ Select the connection running your robot or simulation before using these panels
 ## Inspect joint feedback
 
 1. Open **Topics** and filter for `/joint_states`. Use the type column to identify `sensor_msgs/msg/JointState`. The rate is a snapshot from this session and can vary.
-2. Select the topic and use **Echo** to read the incoming messages. Match each entry in `position` to the corresponding entry in `name`.
+2. Select the topic and choose **Echo Once** for one sample or **Live Echo** to follow incoming samples. Match each entry in `position` to the corresponding entry in `name`.
 3. To plot a joint over time, follow [Plot an OpenArm joint](live-inspector.md#plot-an-openarm-joint).
 
 ![OpenArm Topics view showing joint states, topic types, and live rates](images/openarm-topics.webp)
+
+![Joint states details with the message type, activity, publishers, QoS, and echoed OpenArm joint names](images/openarm-joint-states-echo.webp)
+
+*The output below the Echo buttons shows joint names from an incoming sample.*
 
 ## Query the controller manager
 
