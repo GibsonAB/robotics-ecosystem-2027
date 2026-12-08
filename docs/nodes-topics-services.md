@@ -33,9 +33,13 @@ Select the connection running your robot or simulation before using these panels
 
 1. Open **Services** and find `/controller_manager/list_controllers`. The name may include a namespace in another workspace.
 2. Select **Definition** to inspect `controller_manager_msgs/srv/ListControllers`.
-3. Select **Call** and submit the empty request (`{}`). Look for the controller names and states in the response.
+3. Select **Call** to open the dialog, then select **Call Service**. This service uses an empty request (`{}`). Look for **Service responded** and check the returned controller names and states.
 
 ![OpenArm Services view with Definition and Call beside the controller manager services](images/openarm-services.webp)
+
+![ListControllers response with an empty request, an active left gripper controller, and its claimed position interface](images/openarm-list-controllers-response.webp)
+
+*The OpenArm response shows `left_gripper_controller` in the `active` state with `openarm_left_finger_joint1/position` listed under `claimed_interfaces`.*
 
 ## Troubleshooting
 
