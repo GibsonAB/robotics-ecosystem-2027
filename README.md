@@ -22,6 +22,7 @@ Start with [Installation](docs/installation.md), then follow [First run with a R
 | [Code & Packages](docs/code-and-packages.md) | Browse and edit project files, create ROS 2 packages, and rebuild. |
 | [Tools & Supported Apps](docs/tools.md) | Choose an external tool and understand its prerequisites and launch workflow. |
 | [Nodes, Topics & Services](docs/nodes-topics-services.md) | Discover nodes, echo and publish topics, and inspect service interfaces. |
+| [System Vitals](docs/vitals.md) | Check topic activity, message rates, and node resources. |
 | [TF Frames](docs/tf-frames.md) | Inspect the frame tree and look up transforms. |
 | [ROS Controls](docs/ros-controls.md) | Inspect controller state, parameters, lifecycle nodes, actions, and components. |
 | [Connections & Settings](docs/connections.md) | Set up ROS domain profiles, discovery, and desktop preferences. |

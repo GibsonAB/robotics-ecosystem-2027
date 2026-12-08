@@ -15,4 +15,4 @@ Settings also provides desktop preferences such as themes. The sidebar can be hi
 
 ## Vitals
 
-If Vitals is available in your build, check its active ROS profile before comparing observations across systems. Use [Nodes, Topics & Services](nodes-topics-services.md) to confirm graph discovery and [Live Inspector](live-inspector.md) to check message arrival and age directly. Consult the release notes for the metrics verified for the installer.
+Use [System Vitals](vitals.md) to monitor topic activity and node resources on the active ROS connection.
