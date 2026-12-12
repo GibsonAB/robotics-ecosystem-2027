@@ -1,19 +1,32 @@
 # Tools & Supported Apps
 
-The Tools panel is for launching external applications installed on your machine. Check the release notes for the tested platform and executable combinations, and use your project's ROS and simulator setup instructions for its dependencies.
+Open **Tools → Refresh discovery** with your workspace and [ROS connection](connections.md) selected. The list shows what the workbench can find on this computer. Install external applications separately.
 
-| Tool | What to check before opening it | What to do after it opens |
-| --- | --- | --- |
-| **RViz2** | Install RViz2 for the ROS distribution in use. Select the same connection as your robot or simulator when launching it. | Choose a fixed frame published by the project and add an appropriate display such as TF, RobotModel, or LaserScan. |
-| **rqt** | Install rqt and any plugins needed for your workflow. | Select the desired plugin. For graph inspection, use the graph plugin with a running ROS system on the same connection. |
-| **Gazebo** | Install the simulator generation and ROS integration required by your project. Check the launch instructions for the matching bridge, models, and plugins. | Open a world or use the project's launch file to start the simulation with its ROS nodes. Verify that the project's expected ROS topics appear. |
+## Choose a tool
 
-To open a supported app, find it in **Tools** and use its launch action. Read the tool output if the process exits or no window appears. Launching a general tool is useful for inspecting a session. Use [Build & Launch](build-and-launch.md) when the project needs to start several processes together.
+Here are some starting points. Open the **Tool** menu for the full selection.
 
-Gazebo Harmonic docking was exercised in a development build under X11/XWayland. See [Split View and docking](split-view-and-docking.md) for the workflow. Isaac Sim launch and detection are pending verification for the public release.
+| Tool | When to use it |
+| --- | --- |
+| RViz2 | Display a robot, TF frames and sensor data. Choose a fixed frame from the [TF tree](tf-frames.md). |
+| rqt Graph | Trace the publishers and subscribers connected to a topic. |
+| rqt Console | Filter ROS log messages while a project runs. |
+| Gazebo | Open a simulation world. Match the Gazebo version and bridge to your project. |
+| MuJoCo | Run a physics model. Use **Set up MuJoCo** if the runtime needs configuration. |
+| NVIDIA Isaac Sim | Start a local Isaac Sim installation. Enable the ROS 2 bridge in your scene to inspect its topics. |
+| Webots | Open a simulation using your configured Webots installation. |
+| Nav2 project launch | Start a navigation project with its own map and launch arguments. |
+| MoveIt project launch | Run a robot’s motion planning launch file. |
+| MoveIt Setup Assistant | Create or adjust a MoveIt configuration for a robot model. |
 
 ## Check local availability
 
-Choose **Refresh discovery**, then open the tool list. **Configuration required** means there are settings to complete. **Available** indicates detection on this computer. Test the chosen project separately.
+**Available** means the workbench detected the tool. **Configuration required** means you need to supply settings such as a path. For **Missing dependency**, install the required component and refresh discovery.
 
-![Tool availability for one ROS Humble installation](images/tools-list.webp)
+![The Tools menu grouped by workflow](images/tools-list.webp)
+
+## Run and reuse a setup
+
+Choose a tool, review its options and launch it. Expand **Session logs** if the window closes unexpectedly. For repeated runs, enter a configuration name and choose **Save current configuration**.
+
+Try [Split View & Docking](split-view-and-docking.md) to compare a simulator with [Halo’s recent motion view](holographic-view.md#inspect-recent-motion). For a workspace launch file that starts multiple nodes, see [Build & Launch](build-and-launch.md).

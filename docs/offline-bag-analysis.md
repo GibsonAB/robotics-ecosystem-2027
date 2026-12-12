@@ -12,7 +12,7 @@ See the release notes for the verified bag formats and compression support. The 
 
 ## Plot a joint
 
-Select `/joint_states` and pause at the time of interest. Expand **name** and find the joint index. Expand **position** and click **Plot** beside the number at that index. Check that the joint order stays consistent across samples. Repeat for velocity or effort when present.
+Select `/joint_states` and pause at the time of interest. Choose a joint by name and select **Plot position**, **Plot velocity** or **Plot effort**. A disabled control can indicate a missing value, an existing plot or the eight-plot limit. Plots follow the displayed array index, so check that joint order stays constant across samples.
 
 The example below has 3,006 messages over 30.050 seconds. Its 16 positions are fields of one topic. **Play** moves the local cursor. **Replay to ROS** publishes messages to the chosen ROS connection.
 

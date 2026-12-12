@@ -49,6 +49,10 @@ Open **Live components** to check feedback. Solid red indicates inactivity or mi
 
 ## Inspect recent motion
 
+![Halo showing OpenArm joint feedback and timing alongside the docked MuJoCo simulation](images/inspect-recent-motion.webp)
+
+The capture shows `openarm_left_joint7`. The cyan trace follows the displayed position and the yellow points show the latest received position. Use **Jump to a timing gap** to examine an interval marked by Halo.
+
 In **Live Kinematics**, click **Inspect recent motion** just after a hesitation. Choose a joint and compare the received and displayed positions. Use the rows below to check message arrival, applied feedback and drawing times. A difference at one instant alone does not establish a timing fault.
 
 Choose **Save incident** to review the capture later with **Open incident**. Select **Go live** to resume following the robot.
