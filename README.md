@@ -32,3 +32,9 @@ Start with [Installation](docs/installation.md), then follow [First run and ROS 
 For help with build, launch, discovery, visualization, or bag issues, see [Troubleshooting](docs/troubleshooting.md).
 
 These guides describe the pre-release workflow. The release notes will identify supported platform and external-tool combinations for the published installer.
+
+## License and privacy
+
+Robotics Ecosystem 2027 is proprietary software. Individuals and organizations may use it free of charge for personal, educational, research and commercial work. You retain your rights in the projects you create. The license applies to the workbench, including downloads from this repository.
+
+[Software license](LICENSE.md) · [Third-party notices and credits](THIRD_PARTY_NOTICES.md) · [Privacy notice](PRIVACY.md)
