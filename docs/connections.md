@@ -16,3 +16,9 @@ Settings also provides desktop preferences such as themes. The sidebar can be hi
 ## Vitals
 
 Use [System Vitals](vitals.md) to monitor topic activity and node resources on the active ROS connection.
+
+## ROS CLI daemon
+
+Under **Settings → ROS connections**, check the active domain first. Use **Status**, **Start**, **Stop** or **Restart** under **ROS CLI daemon**. These buttons manage the discovery daemon. To end a running project, use its session controls in **Launch**.
+
+![Connection profile and daemon controls](images/profiles.webp)

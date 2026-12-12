@@ -1,4 +1,8 @@
-# First run with a ROS 2 rover
+# First run
+
+Open **Tools → Try a ROS example** to test a connection without a robot. Check the domain and wait for the example to build, launch and receive a status message. Choose **View in Topics** to see the stream. **Stop example** ends the session. Closing the dialog leaves it running under **Launch**.
+
+## Try a ROS 2 rover
 
 Use a ROS 2 rover workspace you can already build for your ROS distribution. For this example, choose one with a simulator launch file, a LaserScan topic, and TF from the robot base to its LiDAR. The examples use `/scan`, `base_link`, and `laser`. Substitute your project's names where they differ.
 

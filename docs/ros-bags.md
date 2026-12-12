@@ -17,3 +17,11 @@ Use ROS Bags to capture ROS messages during a live session and replay them later
 4. Stop playback and check the session status when done.
 
 A bag can contain command topics as well as sensor data. Review the recorded topics and playback destination before replaying on a robot network.
+
+## Check what was saved
+
+With simulation time enabled, the recorder needs messages on `/clock`. After **Stop and finalize**, check the session card for **Saved** and open **Analyze recording**. Compare the recorded topics with your selection. A total message count alone cannot confirm every stream was captured.
+
+For example, joint feedback may arrive continuously while a trajectory command topic stays silent. Check the exact topic in **Topics** during the relevant operation. Check publisher availability and QoS if expected messages are absent.
+
+![Offline view showing 3,006 messages on one recorded topic](images/bags-inspect.webp)

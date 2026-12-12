@@ -9,3 +9,11 @@ Offline Bag Analysis lets you examine recorded messages on a shared timeline. St
 5. When a plotted sample precedes the selected playhead, check its sample age before interpreting the values as simultaneous.
 
 See the release notes for the verified bag formats and compression support. The development audit exercised split SQLite bag decoding and plots. For playback that publishes messages to ROS 2, use [Replay to ROS](ros-bags.md#replay-to-ros).
+
+## Plot a joint
+
+Select `/joint_states` and pause at the time of interest. Expand **name** and find the joint index. Expand **position** and click **Plot** beside the number at that index. Check that the joint order stays consistent across samples. Repeat for velocity or effort when present.
+
+The example below has 3,006 messages over 30.050 seconds. Its 16 positions are fields of one topic. **Play** moves the local cursor. **Replay to ROS** publishes messages to the chosen ROS connection.
+
+![JointState message fields in the offline inspector](images/bags-inspect.webp)

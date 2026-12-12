@@ -40,3 +40,15 @@ To inspect a local model, pick a URDF or load it with its mesh folder. **Load de
 | Parts of the model are missing | Check the URDF mesh references. For a local model, include its mesh folder. |
 | Model stays fixed during simulation motion | Select **Live Kinematics** and echo the joint feedback topic. Check for matching joint names and changing positions when the arm moves. |
 | Pose disagrees with other views | Inspect the published frames in [TF Frames](tf-frames.md). |
+
+## Live components
+
+Open **Live components** to check feedback. Solid red indicates inactivity or missing feedback. Blinking red indicates a reported fault or interrupted expected feedback. Check the location note when Halo infers a position or cannot verify it. A mesh alone may contain parts without individual sensor frames or motor joints.
+
+![OpenArm with motor labels and 20 live components](images/halo-live.webp)
+
+## Inspect recent motion
+
+In **Live Kinematics**, click **Inspect recent motion** just after a hesitation. Choose a joint and compare the received and displayed positions. Use the rows below to check message arrival, applied feedback and drawing times. A difference at one instant alone does not establish a timing fault.
+
+Choose **Save incident** to review the capture later with **Open incident**. Select **Go live** to resume following the robot.
