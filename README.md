@@ -1,5 +1,7 @@
 # Robotics Ecosystem 2027
 
+[![Total release downloads](https://img.shields.io/github/downloads/GibsonAB/robotics-ecosystem-2027/total?style=for-the-badge&color=00b4d8)](https://github.com/GibsonAB/robotics-ecosystem-2027/releases)
+
 **Planned release · December 13, 2026**
 
 Robotics Ecosystem 2027 is a local desktop workbench for ROS 2. Open a workspace, build and launch a robot or simulation, inspect the running system, and record or analyze ROS bags.
