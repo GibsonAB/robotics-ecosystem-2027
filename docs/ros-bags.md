@@ -25,3 +25,9 @@ With simulation time enabled, the recorder needs messages on `/clock`. After **S
 For example, joint feedback may arrive continuously while a trajectory command topic stays silent. Check the exact topic in **Topics** during the relevant operation. Check publisher availability and QoS if expected messages are absent.
 
 ![Offline view showing 3,006 messages on one recorded topic](images/bags-inspect.webp)
+
+## Compare velocity and effort
+
+In this 9.88-second OpenArm recording, both plots follow `openarm_left_joint4` on `/joint_states`. Around 7.4 seconds, velocity (green) returns to zero while effort (orange) stays above zero.
+
+![OpenArm joint velocity and effort plotted against elapsed time in the Bags view](images/bags-joint-plots.webp)

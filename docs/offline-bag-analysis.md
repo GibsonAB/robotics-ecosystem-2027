@@ -17,3 +17,9 @@ Select `/joint_states` and pause at the time of interest. Choose a joint by name
 The example below has 3,006 messages over 30.050 seconds. Its 16 positions are fields of one topic. **Play** moves the local cursor. **Replay to ROS** publishes messages to the chosen ROS connection.
 
 ![JointState message fields in the offline inspector](images/bags-inspect.webp)
+
+## Compare velocity and effort
+
+In this 9.88-second OpenArm recording, both plots follow `openarm_left_joint4` on `/joint_states`. Around 7.4 seconds, velocity (green) returns to zero while effort (orange) stays above zero.
+
+![OpenArm joint velocity and effort plotted against elapsed time in the Bags view](images/bags-joint-plots.webp)
