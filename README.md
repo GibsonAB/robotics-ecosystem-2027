@@ -2,7 +2,7 @@
 
 [![Total release downloads](https://img.shields.io/github/downloads/GibsonAB/robotics-ecosystem-2027/total?style=for-the-badge&color=00b4d8)](https://github.com/GibsonAB/robotics-ecosystem-2027/releases)
 
-**Planned release · December 13, 2026**
+**Latest version** · [v1.0.0 — Download for Ubuntu 22.04](https://github.com/GibsonAB/robotics-ecosystem-2027/releases/tag/v1.0.0)
 
 Robotics Ecosystem 2027 is a local desktop workbench for ROS 2. Open a workspace, build and launch a robot or simulation, inspect the running system, and record or analyze ROS bags.
 
@@ -10,7 +10,7 @@ Robotics Ecosystem 2027 is a local desktop workbench for ROS 2. Open a workspace
 
 ## Download and install
 
-The Ubuntu installer is planned for **Ubuntu 22.04 on amd64 with ROS 2 Humble**. Check [GitHub Releases](https://github.com/GibsonAB/robotics-ecosystem-2027/releases) for the installer, compatibility details, and the SHA-256 checksum when the release is published.
+Robotics Ecosystem 2027 supports **Ubuntu 22.04 on amd64 with ROS 2 Humble**. Download the `.deb` installer and `SHA256SUMS.txt` from the [latest GitHub release](https://github.com/GibsonAB/robotics-ecosystem-2027/releases/latest).
 
 Start with [Installation](docs/installation.md), then follow [First run and ROS example](docs/first-run.md).
 
@@ -33,7 +33,7 @@ Start with [Installation](docs/installation.md), then follow [First run and ROS 
 
 For help with build, launch, discovery, visualization, or bag issues, see [Troubleshooting](docs/troubleshooting.md).
 
-These guides describe the pre-release workflow. The release notes will identify supported platform and external-tool combinations for the published installer.
+See the release notes for supported platforms and external-tool requirements.
 
 ## Contact us
 
