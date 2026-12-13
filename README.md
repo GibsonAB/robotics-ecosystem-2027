@@ -35,6 +35,10 @@ For help with build, launch, discovery, visualization, or bag issues, see [Troub
 
 These guides describe the pre-release workflow. The release notes will identify supported platform and external-tool combinations for the published installer.
 
+## Contact us
+
+Report an issue by emailing [roboticsecosystem@gmail.com](mailto:roboticsecosystem@gmail.com). Include the steps to reproduce it, what you expected, what happened, and your app, Ubuntu and ROS 2 versions. Please attach screenshots showing the problem. Hide credentials, verification codes and private details before sending.
+
 ## License and privacy
 
 Robotics Ecosystem 2027 is proprietary software. Individuals and organizations may use it free of charge for personal, educational, research and commercial work. You retain your rights in the projects you create. The license applies to the workbench, including downloads from this repository.
