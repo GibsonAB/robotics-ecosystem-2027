@@ -15,9 +15,9 @@ case "${VERSION_ID:-}" in
         printf '%s\n' 'Selected Ubuntu 22.04 / ROS 2 Humble (stable).'
         ;;
     24.04)
-        tag=v1.1.0-jazzy-qa1
-        package=robotics-ecosystem-2027-1.1.0-jazzy-qa1-ubuntu24.04-amd64.deb
-        sha256=97e72a6b61b10768fba15d888a8a1c9206a02737d9e6e7a6e061847e30e78ccd
+        tag=v1.1.0-jazzy-qa3
+        package=robotics-ecosystem-2027-1.1.0-jazzy-qa3-ubuntu24.04-amd64.deb
+        sha256=df779a535a920137a37b00721391e1e41eff9f0c48725c94add7ea8274c87f16
         printf '%s\n' 'Selected Ubuntu 24.04 / ROS 2 Jazzy (QA prerelease).'
         ;;
     *)
