@@ -10,9 +10,21 @@ Robotics Ecosystem 2027 is a local desktop workbench for ROS 2. Open a workspace
 
 ## Download and install
 
+On Ubuntu 22.04 or 24.04 (amd64), run the following with Git and curl installed.
+
+```bash
+git clone https://github.com/GibsonAB/robotics-ecosystem-2027.git &&
+cd robotics-ecosystem-2027 &&
+bash install.sh
+```
+
+The script selects Humble stable on Ubuntu 22.04 or Jazzy QA on Ubuntu 24.04, downloads the matching release package, checks its SHA-256, and runs `sudo apt install`. Install ROS 2 separately.
+
+### Manual installation
+
 Both installers target amd64. Download the installer and its checksum from the release for your Ubuntu and ROS 2 versions. Run the commands in the folder containing both files.
 
-### Ubuntu 22.04 + ROS 2 Humble
+#### Ubuntu 22.04 + ROS 2 Humble
 
 [Download v1.0.0 (stable)](https://github.com/GibsonAB/robotics-ecosystem-2027/releases/tag/v1.0.0)
 
@@ -23,7 +35,7 @@ sudo apt install ./robotics-ecosystem-2027-1.0-amd64.deb
 
 Start with [Installation](docs/installation.md), then follow [First run and ROS example](docs/first-run.md).
 
-### Ubuntu 24.04 + ROS 2 Jazzy
+#### Ubuntu 24.04 + ROS 2 Jazzy
 
 [Download v1.1.0 Jazzy QA 1](https://github.com/GibsonAB/robotics-ecosystem-2027/releases/tag/v1.1.0-jazzy-qa1)
 
