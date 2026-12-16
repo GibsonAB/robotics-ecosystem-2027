@@ -2,7 +2,7 @@
 
 [![Total release downloads](https://img.shields.io/github/downloads/GibsonAB/robotics-ecosystem-2027/total?style=for-the-badge&color=00b4d8)](https://github.com/GibsonAB/robotics-ecosystem-2027/releases)
 
-**Latest version** · [v1.0.0 — Download for Ubuntu 22.04](https://github.com/GibsonAB/robotics-ecosystem-2027/releases/tag/v1.0.0)
+**Downloads** · [Ubuntu 22.04 + Humble](https://github.com/GibsonAB/robotics-ecosystem-2027/releases/tag/v1.0.0) · [Ubuntu 24.04 + Jazzy QA](https://github.com/GibsonAB/robotics-ecosystem-2027/releases/tag/v1.1.0-jazzy-qa1)
 
 Robotics Ecosystem 2027 is a local desktop workbench for ROS 2. Open a workspace, build and launch a robot or simulation, inspect the running system, and record or analyze ROS bags.
 
@@ -10,9 +10,31 @@ Robotics Ecosystem 2027 is a local desktop workbench for ROS 2. Open a workspace
 
 ## Download and install
 
-Robotics Ecosystem 2027 supports **Ubuntu 22.04 on amd64 with ROS 2 Humble**. Download the `.deb` installer and `SHA256SUMS.txt` from the [latest GitHub release](https://github.com/GibsonAB/robotics-ecosystem-2027/releases/latest).
+Both installers target amd64. Download the installer and its checksum from the release for your Ubuntu and ROS 2 versions. Run the commands in the folder containing both files.
+
+### Ubuntu 22.04 + ROS 2 Humble
+
+[Download v1.0.0 (stable)](https://github.com/GibsonAB/robotics-ecosystem-2027/releases/tag/v1.0.0)
+
+```bash
+sha256sum -c SHA256SUMS.txt &&
+sudo apt install ./robotics-ecosystem-2027-1.0-amd64.deb
+```
 
 Start with [Installation](docs/installation.md), then follow [First run and ROS example](docs/first-run.md).
+
+### Ubuntu 24.04 + ROS 2 Jazzy
+
+[Download v1.1.0 Jazzy QA 1](https://github.com/GibsonAB/robotics-ecosystem-2027/releases/tag/v1.1.0-jazzy-qa1)
+
+Install ROS 2 Jazzy separately. This prerelease is for testing. Full feature parity and first-run verification on a standard Ubuntu desktop are pending.
+
+```bash
+sha256sum -c SHA256SUMS-jazzy-qa1.txt &&
+sudo apt install ./robotics-ecosystem-2027-1.1.0-jazzy-qa1-ubuntu24.04-amd64.deb
+```
+
+Open **Robotics Ecosystem 2027** from the applications menu after installation.
 
 ## Features
 
