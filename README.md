@@ -2,7 +2,7 @@
 
 [![Total release downloads](https://img.shields.io/github/downloads/GibsonAB/robotics-ecosystem-2027/total?style=for-the-badge&color=00b4d8)](https://github.com/GibsonAB/robotics-ecosystem-2027/releases)
 
-**Downloads** · [Ubuntu 22.04 + Humble](https://github.com/GibsonAB/robotics-ecosystem-2027/releases/tag/v1.0.0) · [Ubuntu 24.04 + Jazzy QA](https://github.com/GibsonAB/robotics-ecosystem-2027/releases/tag/v1.1.0-jazzy-qa3)
+**Downloads** · [GitHub Releases](https://github.com/GibsonAB/robotics-ecosystem-2027/releases)
 
 Robotics Ecosystem 2027 is a local desktop workbench for ROS 2. Open a workspace, build and launch a robot or simulation, inspect the running system, and record or analyze ROS bags.
 
@@ -18,7 +18,9 @@ cd robotics-ecosystem-2027 &&
 bash install.sh
 ```
 
-The script selects Humble stable on Ubuntu 22.04 or Jazzy QA on Ubuntu 24.04, downloads the matching release package, checks its SHA-256, and runs `sudo apt install`. Install ROS 2 separately.
+The script checks GitHub each time it runs and installs the highest version with a compatible `.deb` for your Ubuntu release. Newer QA prereleases are eligible and labeled before installation. It verifies the package against GitHub’s SHA-256 digest and then runs `sudo apt install`. Install ROS 2 separately.
+
+If you already cloned the repository, run `git pull --ff-only` inside it before running `bash install.sh`.
 
 ### Manual installation
 
@@ -26,24 +28,24 @@ Both installers target amd64. Download the installer and its checksum from the r
 
 #### Ubuntu 22.04 + ROS 2 Humble
 
-[Download v1.0.0 (stable)](https://github.com/GibsonAB/robotics-ecosystem-2027/releases/tag/v1.0.0)
+[Download v1.1.1 (stable)](https://github.com/GibsonAB/robotics-ecosystem-2027/releases/tag/v1.1.1)
 
 ```bash
-sha256sum -c SHA256SUMS.txt &&
-sudo apt install ./robotics-ecosystem-2027-1.0-amd64.deb
+sha256sum -c SHA256SUMS-humble.txt &&
+sudo apt install ./robotics-ecosystem-2027-1.1.1-ubuntu22.04-amd64.deb
 ```
 
 Start with [Installation](docs/installation.md), then follow [First run and ROS example](docs/first-run.md).
 
 #### Ubuntu 24.04 + ROS 2 Jazzy
 
-[Download v1.1.0 Jazzy QA 3](https://github.com/GibsonAB/robotics-ecosystem-2027/releases/tag/v1.1.0-jazzy-qa3)
+[Download v1.1.2 WSL QA](https://github.com/GibsonAB/robotics-ecosystem-2027/releases/tag/v1.1.2-wsl-qa)
 
 Install ROS 2 Jazzy separately. This prerelease is for testing. Full feature parity and first-run verification on a standard Ubuntu desktop are pending.
 
 ```bash
-sha256sum -c SHA256SUMS-jazzy-qa3.txt &&
-sudo apt install ./robotics-ecosystem-2027-1.1.0-jazzy-qa3-ubuntu24.04-amd64.deb
+sha256sum -c SHA256SUMS-wsl-qa.txt &&
+sudo apt install ./robotics-ecosystem-2027-1.1.2-wsl-qa-ubuntu24.04-amd64.deb
 ```
 
 Open **Robotics Ecosystem 2027** from the applications menu after installation. If Holo reports that it needs WebGL2 on WSL, close the app and reopen it in software-rendering mode.
